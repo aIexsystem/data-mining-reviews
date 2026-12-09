@@ -21,9 +21,8 @@ Goal: predict if a customer recommends the product from the review text, and see
 ```
 data/raw/          original csv (not in git)
 data/processed/    cleaned data
-notebooks/         jupyter notebooks, run in order
 reports/figures/   saved plots
-src/               helper functions
+src/               python scripts, run in order (01, 02, ...)
 ```
 
 ## How to run
@@ -42,4 +41,8 @@ python -c "import kagglehub; kagglehub.dataset_download('nicapotato/womens-ecomm
 
 then rename the file to `reviews.csv`.
 
-Then open notebooks with `jupyter notebook`.
+Run scripts from the project folder:
+
+```
+python src/01_data_overview.py
+```
