@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# data is too big for git, see README
+data/raw/*.csv
+data/processed/*.csv
