@@ -45,4 +45,6 @@ Run scripts from the project folder:
 
 ```
 python src/01_data_overview.py
+python src/02_cleaning.py
+python src/03_preprocessing.py
 ```

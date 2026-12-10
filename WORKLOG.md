@@ -6,3 +6,10 @@
 - notebook 01: shape, types, missing values, duplicates, target
 - found: 845 empty texts, 21 duplicates, target is imbalanced (82/18)
 - moved from jupyter to plain .py scripts, notebook 01 is now src/01_data_overview.py
+
+## 11.12
+- 02_cleaning: removed empty texts, repeated reviews and rows without department, 22621 reviews left
+- joined title and review into one text
+- some texts had broken html codes (like &amp;#39;), fixed
+- 03_preprocessing: lowercase, stopwords, lemmatization. kept "not", "no", "but" because they change the meaning
+- average review went from about 63 to 33 words

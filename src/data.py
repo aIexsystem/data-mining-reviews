@@ -4,6 +4,8 @@ import pandas as pd
 # paths from project root, so scripts work from any folder
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 RAW_PATH = os.path.join(ROOT, "data", "raw", "reviews.csv")
+CLEAN_PATH = os.path.join(ROOT, "data", "processed", "reviews_clean.csv")
+PREP_PATH = os.path.join(ROOT, "data", "processed", "reviews_prep.csv")
 FIG_DIR = os.path.join(ROOT, "reports", "figures")
 
 
