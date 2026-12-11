@@ -48,4 +48,5 @@ python src/01_data_overview.py
 python src/02_cleaning.py
 python src/03_preprocessing.py
 python src/04_eda.py
+python src/05_features.py
 ```

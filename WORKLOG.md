@@ -18,3 +18,6 @@
 - 04_eda: plots by department, age, review length, top words (in reports/figures)
 - age and length almost do not differ between recommend yes and no
 - words like poor, cheap, unflattering, returned are typical for "no"
+- 05_features: TF-IDF (words + bigrams) and VADER sentiment scores
+- VADER only baseline: accuracy 0.846 but f1 for "no" just 0.375, many negative reviews use positive words
+- next: Naive Bayes and Logistic Regression with 5-fold CV
