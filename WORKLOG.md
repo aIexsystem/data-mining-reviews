@@ -13,3 +13,8 @@
 - some texts had broken html codes (like &amp;#39;), fixed
 - 03_preprocessing: lowercase, stopwords, lemmatization. kept "not", "no", "but" because they change the meaning
 - average review went from about 63 to 33 words
+
+## 12.12
+- 04_eda: plots by department, age, review length, top words (in reports/figures)
+- age and length almost do not differ between recommend yes and no
+- words like poor, cheap, unflattering, returned are typical for "no"
