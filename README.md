@@ -49,4 +49,5 @@ python src/02_cleaning.py
 python src/03_preprocessing.py
 python src/04_eda.py
 python src/05_features.py
+python src/06_models.py
 ```

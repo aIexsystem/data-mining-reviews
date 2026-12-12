@@ -1,0 +1,4 @@
+model,accuracy,accuracy_std,precision_no,precision_no_std,recall_no,recall_no_std,f1_no,f1_no_std,f1_macro,f1_macro_std,roc_auc,roc_auc_std
+Naive Bayes,0.859,0.002,0.927,0.019,0.239,0.007,0.379,0.01,0.65,0.006,0.951,0.002
+LogReg,0.902,0.002,0.837,0.012,0.572,0.008,0.68,0.006,0.811,0.004,0.955,0.002
+LogReg balanced,0.897,0.004,0.663,0.01,0.877,0.012,0.755,0.008,0.845,0.005,0.955,0.002

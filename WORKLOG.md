@@ -21,3 +21,9 @@
 - 05_features: TF-IDF (words + bigrams) and VADER sentiment scores
 - VADER only baseline: accuracy 0.846 but f1 for "no" just 0.375, many negative reviews use positive words
 - next: Naive Bayes and Logistic Regression with 5-fold CV
+
+## 13.12
+- 06_models: Naive Bayes, LogReg and LogReg with class_weight="balanced", stratified 5-fold CV
+- tfidf inside the pipeline so there is no leakage between folds
+- best f1 for "no": LogReg balanced 0.755 (NB 0.379, plain LogReg 0.68)
+- results saved to reports/cv_results.csv
