@@ -27,3 +27,7 @@
 - tfidf inside the pipeline so there is no leakage between folds
 - best f1 for "no": LogReg balanced 0.755 (NB 0.379, plain LogReg 0.68)
 - results saved to reports/cv_results.csv
+
+## 14.12
+- 07_metrics: confusion matrix and classification report for LogReg balanced (cross_val_predict, same folds)
+- 3597 of 4100 "no" found, 503 missed, 1833 false alarms
