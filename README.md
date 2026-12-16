@@ -52,6 +52,7 @@ python src/05_features.py
 python src/06_models.py
 python src/07_metrics.py
 python src/08_insights.py
+python src/09_roc_curve.py
 ```
 
 ## Results
@@ -60,7 +61,7 @@ python src/08_insights.py
 
 | model | accuracy | recall no | f1 no | roc auc |
 |---|---|---|---|---|
-| VADER only | 0.846 | 0.26 | 0.375 | - |
+| VADER only | 0.846 | 0.26 | 0.375 | 0.809 |
 | Naive Bayes | 0.859 | 0.24 | 0.379 | 0.951 |
 | LogReg | 0.902 | 0.57 | 0.680 | 0.955 |
 | LogReg balanced | 0.897 | 0.88 | 0.755 | 0.955 |

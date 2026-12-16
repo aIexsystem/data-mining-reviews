@@ -39,3 +39,4 @@
 - checked everything from a fresh clone, all scripts run without errors
 - added short results to README
 - next: report (pdf)
+- 09_roc_curve: ROC curves for NB, LogReg, LogReg balanced and VADER. text models AUC 0.951-0.955, VADER 0.809
