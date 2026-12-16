@@ -36,3 +36,6 @@
 - 08_insights: words with biggest LogReg weights and look at the mistakes
 - "no" words are mostly about fit, quality and returns (unflattering, cheap, returned)
 - most errors are 3-4 star mixed reviews
+- checked everything from a fresh clone, all scripts run without errors
+- added short results to README
+- next: report (pdf)

@@ -53,3 +53,22 @@ python src/06_models.py
 python src/07_metrics.py
 python src/08_insights.py
 ```
+
+## Results
+
+5-fold CV, "no" = customer does not recommend (18% of reviews).
+
+| model | accuracy | recall no | f1 no | roc auc |
+|---|---|---|---|---|
+| VADER only | 0.846 | 0.26 | 0.375 | - |
+| Naive Bayes | 0.859 | 0.24 | 0.379 | 0.951 |
+| LogReg | 0.902 | 0.57 | 0.680 | 0.955 |
+| LogReg balanced | 0.897 | 0.88 | 0.755 | 0.955 |
+
+Best model is LogReg with class_weight="balanced", it finds 88% of unhappy customers.
+
+Main findings:
+- negative reviews are mostly about fit and quality (unflattering, huge, cheap, poor) and returns
+- "wanted to love" is a typical start of a negative review
+- many negative reviews still use positive words, so VADER alone does not work well
+- most mistakes are 3-4 star mixed reviews
