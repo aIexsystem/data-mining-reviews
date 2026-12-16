@@ -13,19 +13,22 @@ Goal: predict if a customer recommends the product from the review text, and see
 - EDA
 - TF-IDF features + VADER sentiment
 - Naive Bayes and Logistic Regression, 5-fold CV
-- metrics and insights
+- metrics, ROC curves and insights
 - report
 
 ## Structure
 
 ```
 data/raw/          original csv (not in git)
-data/processed/    cleaned data
+data/processed/    cleaned data and predictions (not in git)
 reports/figures/   saved plots
+reports/           cv_results.csv with model scores
 src/               python scripts, run in order (01, 02, ...)
 ```
 
 ## How to run
+
+Tested with Python 3.13.
 
 ```
 python3 -m venv venv
