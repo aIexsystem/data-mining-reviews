@@ -51,4 +51,5 @@ python src/04_eda.py
 python src/05_features.py
 python src/06_models.py
 python src/07_metrics.py
+python src/08_insights.py
 ```

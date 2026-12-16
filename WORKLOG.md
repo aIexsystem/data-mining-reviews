@@ -31,3 +31,8 @@
 ## 14.12
 - 07_metrics: confusion matrix and classification report for LogReg balanced (cross_val_predict, same folds)
 - 3597 of 4100 "no" found, 503 missed, 1833 false alarms
+
+## 16.12
+- 08_insights: words with biggest LogReg weights and look at the mistakes
+- "no" words are mostly about fit, quality and returns (unflattering, cheap, returned)
+- most errors are 3-4 star mixed reviews
