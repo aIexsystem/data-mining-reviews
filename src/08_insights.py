@@ -41,6 +41,14 @@ print("\nsaved 08_top_coefficients.png")
 
 # ---- mistakes ----
 pred = pd.read_csv(os.path.join(os.path.dirname(FEAT_PATH), "predictions.csv"))
+
+# Count each review once, even if the phrase appears twice.
+phrase = pred["text"].str.contains("wanted to love", case=False, regex=False)
+pair = df["clean_text"].str.contains(r"\bwanted love\b")
+print("Original phrase:", phrase.sum())
+print("Cleaned word pair:", pair.sum())
+print(pd.crosstab(pred.loc[phrase, "Recommended IND"], pred.loc[phrase, "pred"]))
+
 missed = pred[(pred["Recommended IND"] == 0) & (pred["pred"] == 1)]
 false_no = pred[(pred["Recommended IND"] == 1) & (pred["pred"] == 0)]
 

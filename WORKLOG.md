@@ -43,4 +43,6 @@
 ## 17.12
 - final check from a fresh clone, all 9 scripts run, numbers are the same
 - fixed package versions in requirements.txt
-- next: report (pdf)
+- tried keeping all reviews of the same item together in script 06. F1 for "no" barely changed, from 0.755 to 0.754
+- checked why I got 401 reviews with "wanted to love" but 402 with "wanted love" in script 08. In one review the title ended with "wanted!" and the review started with "I love this dress!"
+- added the confusion matrix to the report and explained how I counted words and used the VADER cut-off

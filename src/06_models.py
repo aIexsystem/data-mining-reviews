@@ -7,7 +7,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.naive_bayes import MultinomialNB
 from sklearn.linear_model import LogisticRegression
-from sklearn.model_selection import StratifiedKFold, cross_validate
+from sklearn.model_selection import StratifiedKFold, StratifiedGroupKFold, cross_validate
 from sklearn.metrics import make_scorer, f1_score, precision_score, recall_score
 
 from data import FEAT_PATH, ROOT
@@ -68,6 +68,25 @@ print(results[["model"] + [m + "_std" for m in scoring]].to_string(index=False))
 
 results.to_csv(os.path.join(ROOT, "reports", "cv_results.csv"), index=False)
 print("\nsaved to reports/cv_results.csv")
+
+# Extra check: keep all reviews of the same item together.
+groups = df["Clothing ID"]
+group_cv = StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42)
+folds = list(group_cv.split(X, y, groups))
+
+def overlap(splits):
+    return sum(groups.iloc[test].isin(groups.iloc[train]).sum()
+               for train, test in splits)
+
+print("Test reviews of items seen in training:")
+print("By review:", overlap(cv.split(X, y)))
+print("By item:", overlap(folds))
+assert overlap(folds) == 0
+
+check = cross_validate(models["LogReg balanced"], X, y, cv=folds, scoring=scoring)
+print("Mean scores for unseen items:")
+for metric in scoring:
+    print(metric, round(check["test_" + metric].mean(), 3))
 
 # Notes:
 # - all models are much better than VADER only (f1_no 0.375)
